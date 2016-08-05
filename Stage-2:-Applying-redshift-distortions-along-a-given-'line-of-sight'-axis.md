@@ -1,0 +1,2 @@
+## _**Introduction to redshift distortion:**_
+The universe is expanding at an increasing rate described by the Hubble constant and as such, sources of light which are further away from the point of view of the observer demonstrate a form of Doppler redshift as the light is stretched along its journey.
