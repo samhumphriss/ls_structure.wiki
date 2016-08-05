@@ -1,0 +1,3 @@
+## _**An explanation of the Zeldovich approximation:**_
+
+The Zeldovich approximation is a statistical method attributed to Yakov Borisovich Zel'dovich in 1969. The method is derived from Lagrangian perturbation theory and it provides a way of distorting a particle grid to give a set of statistical properties that approximately matches that of any given input distribution. The method finds extensive use in the area of cosmological N-Body simulation since it can be used alongside the Cosmological principle(?) to run simulations that are more representative of the universe that we are able to observe which further increases our power to test predictive models.
